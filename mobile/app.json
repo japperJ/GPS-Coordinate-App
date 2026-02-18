@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "GPS Tracker",
+    "slug": "gps-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "gps-mobile",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#2196F3"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tourist.gpstracker",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "This app needs access to your location to track GPS coordinates for the treasure hunt.",
+        "NSLocationAlwaysUsageDescription": "This app needs access to your location to track GPS coordinates for the treasure hunt."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#2196F3"
+      },
+      "package": "com.tourist.gpstracker",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow $(PRODUCT_NAME) to use your location."
+        }
+      ]
+    ]
+  }
+}

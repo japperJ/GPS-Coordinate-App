@@ -1,0 +1,24 @@
+{
+  "name": "gps-coordinate-app",
+  "version": "1.0.0",
+  "description": "GPS coordinate tracking app for treasure hunt and tour guide",
+  "private": true,
+  "scripts": {
+    "backend:up": "docker-compose up --build",
+    "backend:down": "docker-compose down",
+    "backend:logs": "docker-compose logs -f api",
+    "backend:db": "docker exec -it gps-app-db-1 psql -U postgres -d gps_app",
+    "mobile:start": "cd mobile && npm start",
+    "mobile:android": "cd mobile && npm run android",
+    "mobile:ios": "cd mobile && npm run ios",
+    "test:client": "node scripts/test-client.js interactive",
+    "test:health": "node scripts/test-client.js health",
+    "test:send": "node scripts/test-client.js send --random",
+    "test:list": "node scripts/test-client.js list",
+    "test:continuous": "node scripts/test-client.js send --random --interval 5",
+    "install:all": "cd backend && npm install && cd ../mobile && npm install"
+  },
+  "keywords": ["gps", "coordinates", "mobile", "treasure-hunt", "tour-guide"],
+  "author": "",
+  "license": "MIT"
+}
